@@ -1,0 +1,2 @@
+# Solidaria.MediatR
+Clean Architecture
